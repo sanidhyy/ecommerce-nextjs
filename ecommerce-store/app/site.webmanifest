@@ -1,12 +1,12 @@
 {
-  "theme_color": "#000",
-  "background_color": "#fff",
+  "theme_color": "#111111",
+  "background_color": "#ffffff",
   "display": "standalone",
   "scope": "/",
   "start_url": "/",
-  "name": "pwa",
-  "short_name": "pwa",
-  "description": "pwa",
+  "name": "Store",
+  "short_name": "Store",
+  "description": "A Next.js 14 E-Commerce Store.",
   "icons": [
     {
       "src": "icons/icon-192x192.png",
@@ -19,7 +19,7 @@
       "type": "image/png"
     },
     {
-      "src": "maskable.png",
+      "src": "icons/maskable.png",
       "sizes": "1024x1024",
       "type": "image/x-icon",
       "purpose": "maskable"
