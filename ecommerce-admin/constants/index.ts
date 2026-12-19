@@ -73,7 +73,7 @@ export const SITE_DATA: Metadata = {
     "react-hot-toast",
     "headlessui",
     "sql",
-    "mysql",
+    "postgresql",
     "prisma",
     "lucide-react",
     "next-pwa",

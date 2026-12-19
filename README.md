@@ -176,7 +176,8 @@ NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/
 NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/
 NEXT_PUBLIC_FRONTEND_STORE_URL=http://localhost:3001
 
-DATABASE_URL=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+DATABASE_URL="postgresql://<username>:<password>@<host>:<port>/ecommerce-nextjs?sslmode=require"
+DIRECT_URL="postgresql://<username>:<password>@<host>:<port>/ecommerce-nextjs?sslmode=require"
 
 NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME="xxxxxxxxxx"
 NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET="xxxxxxxxxxx"
@@ -212,9 +213,7 @@ NEXT_PUBLIC_BILLBOARD_ID=<your-billboard-id>
 
 10. **Prisma Database URL**:
 
-- `DATABASE_URL` is the connection URL for your Aiven MySQL database. You will need to create a Aiven account (https://aiven.io/) or use an existing one. Obtain the connection URL from your Aiven dashboard.
-
-![Copy Aiven MySQL Database Auth URL](/.github/images/step_aiven.png "Copy Aiven MySQL Database Auth URL")
+- `DATABASE_URL`/`DIRECT_URL` is the connection URL for your Neon PostgreSQL database. You will need to create a Neon account (https://console.neon.tech) or use an existing one. Obtain the connection URL from Neon console.
 
 11. **Cloudinary Keys**:
     - **Cloud Name**:
